@@ -90,6 +90,15 @@ A little collection of my learning progress, experiments, and projects.
     </tr>
     <tr>
       <td>Lab Task 03</td>
+       <td>A Java program that calculates students' average grades and displays their remarks and equivalent grades.</td>
+      <td><a href="https://github.com/rochell-lacandula/RL_Java_Projects/tree/5a6c97acfb76518dca7b197c1e54013544431a6c/MIDTERMS/Labtask3">View</a></td>
+    </tr>
+    <tr>
+      <td>Lab Task 04</td>
+       <td>A Java program that uses a package and different methods for basic calculations and conversions.</td>
+      <td><a href="https://github.com/rochell-lacandula/RL_Java_Projects/tree/5a6c97acfb76518dca7b197c1e54013544431a6c/MIDTERMS/Labtask4">View</a></td>
+    </tr>
+    <tr>
       <td>Description</td>
       <td><a href="YOUR_LINK">View</a></td>
     </tr>
