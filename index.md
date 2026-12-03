@@ -99,9 +99,6 @@ A little collection of my learning progress, experiments, and projects.
       <td><a href="https://github.com/rochell-lacandula/RL_Java_Projects/tree/5a6c97acfb76518dca7b197c1e54013544431a6c/MIDTERMS/Labtask4">View</a></td>
     </tr>
     <tr>
-      <td>Description</td>
-      <td><a href="YOUR_LINK">View</a></td>
-    </tr>
   </tbody>
 </table>
 
